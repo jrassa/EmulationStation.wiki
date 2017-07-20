@@ -1,10 +1,11 @@
+- [About This Tutorial](#about-this-tutorial)
 - [Adding Video Support](#adding-video-support)
 - [System Carousel](#system-carousel)
 - [Theme Variables](#theme-variables)
 - [Default Theme](#default-theme)
 
 ---
-##About This Tutorial
+## About This Tutorial
 
 In this tutorial I'm going to take you through some of the more advanced features available when creating a theme for Emulationstation and RetroPie.
 
@@ -27,4 +28,16 @@ Open `spare.xml`
     <view name="video"></view>
 
 </theme>
-'''
+```
+
+---
+
+## System Carousel
+
+---
+
+## Theme Variables
+
+---
+
+## Default Theme
