@@ -2,9 +2,10 @@
   - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/168): Game Collections: Currently supports "All", "Favorites" and "Last Played" systems.
   - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/178): Moved slider menu items back to the top of menu to work around bug affecting some users.
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/177): Fix for lack of zoom transition on video view for systems without marquees.
-  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/173): Themes can now define and reference variables.
-  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/173): Themes can now define a default theme that will be used for any systems that the theme does not explicitly support.
-  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/173): Additional Theme options available for logoText element on System and Gamelist views.
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/173): Variable support for themes.
+    - Themes can now define and reference variables.
+    - Themes can now define a default theme that will be used for any systems that the theme does not explicitly support.
+    - Additional Theme options available for logoText element on System and Gamelist views.
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/170): Carousel sliding transition can now be disabled.
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/175): Returned 'JUMP TO LETTER' option back to top of menu.
 - 2.3.2
@@ -15,46 +16,32 @@
 - 2.3.0
   - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/153): Adding Random Video Screensaver/Attract Mode
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/159): Make color themable for ratings like image component.
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #157 from jrassa/gamelist-fixes
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/157): Game names are no longer cut off in gamelist when using `horizontalMargin` option.
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/157): Selector bar now lines up properly when using `lineSpacing` option.
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/157): Added additional theme options for gamelist to provide better control over rendering of the selector bar.
     - fixes for gamelist bugs; added option to specify image for selector bar
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #156 from hex007/handle-alsa-audio
-    - Fixes for USB sound cards
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/): Fixes for USB sound cards
       - Ability to change device used for Volume control (PCM/Speaker/Master) only on Pi.
       - Ability to change Audio device used for OMX player (local/hdmi/both/ALSA:HW:0,0/ALSA:HW:1,0)
 - 2.2.1
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #154 from jrassa/zoom-transition-fix
-    - fix #151 zoom launch transition by extracting scale factor from trans…
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/154): Fixed broken zoom launch transition.
 - 2.2.0
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #149 from hex007/additional-transitions
-    - Instant transition
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #74 from joolswills/hotkey_configure
-    - allow configuring the "hotkey enable" button
-  - [](https://github.com/RetroPie/EmulationStation/pull/):add hotkey button gfx and hotkey to input configuration
-    - prompt user if no hotkey set, and offer to use select
-    - if no hotkey is set, still save an entry with key id 0, for backward compatibility
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #146 from hex007/consistent-helpstyle
-    - Consistent helpstyle
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #150 from jrassa/render-overflow-fixes
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/149): Added Instant transition.
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/74): Allow configuring the "hotkey enable" button
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/146): Help Component now maintains styling from theme when in menus.
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/150): Prevent views from overflow onto an adjacent view.
     - use clip rects to prevent views overflow onto other views
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #143 from dirk-de-bugger/ShowBusyDuringScraping
-    - Make Scraper non-blocking
-    - Make ScraperSearchHandle::update() non-blocking and ScraperSearchComponent::search() show the busy animation.
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #148 from hex007/video-strech-incorrect
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #135 from pjft/RetroPie-OMX-Player
-    - Adding OMX Player as experimental option for ES
-    - Add options to mute video
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #145 from pjft/Fix-Filtered-GameCount
-    - Fix for Game Count display in System View when filtered
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #142 from jrassa/z-index-fix
-    - fix default z-index values for metadata fields on detail view
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #140 from leosmeira/master
-    - Add new platforms to scraper
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/143): Scaper is no longer blocks UI rendering and properly shows the busy animation.
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/148): Fixed image stretch in video component.
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/): Adding OMX Player option on RPI for improved video rendering.
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/145): Fixed Game Count display in System View when system is filtered.
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/142): Fixed default z-index values for metadata fields on detail view.
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/140): Added new platforms to scraper
 - 2.1.9
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #139 from zefie/master
-    - Add FDS to scraper, as well allow search by ID
-    - add support to search for specific game id using id:###
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #134 from jrassa/system-view-vertical-slide
-    - slide transition will slide vertically for vertical carousel
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/139): Scrapper improvements.
+    - Added FDS to scraper.
+    - Added support to search for specific game id using id:###
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation134/pull/): Slide transition will slide vertically for vertical carousel.
   - [](https://github.com/RetroPie/EmulationStation/pull/):Additional sorting options - fixes #124
     - Adding sorting options for the number of players, release date, genre, developer and publisher.
   - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #52 from HerbFargus/splash-updates
