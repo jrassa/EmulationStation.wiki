@@ -58,7 +58,6 @@
   - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/116): Fixed bug where carousel theme fails to load under certain conditions.
 - 2.1.6
   - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/112): Fix image ratio for first image in video game list view.
-  - [](https://github.com/RetroPie/EmulationStation/pull/):we map to pageup/pagedown not leftbottom/rightbottom - fixes page up / down buttons in date input etc
   - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/101): Added ability to theme the system carousel
 - 2.1.5
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/93): Fix initial text positioning and improve keyboard handling in TextEditComponent
