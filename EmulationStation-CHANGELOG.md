@@ -21,7 +21,6 @@
   - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/157): Game names are no longer cut off in gamelist when using `horizontalMargin` option.
   - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/157): Selector bar now lines up properly when using `lineSpacing` option.
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/157): Added additional theme options for gamelist to provide better control over rendering of the selector bar.
-    - fixes for gamelist bugs; added option to specify image for selector bar
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/): Fixes for USB sound cards
       - Ability to change device used for Volume control (PCM/Speaker/Master) only on Pi.
       - Ability to change Audio device used for OMX player (local/hdmi/both/ALSA:HW:0,0/ALSA:HW:1,0)
