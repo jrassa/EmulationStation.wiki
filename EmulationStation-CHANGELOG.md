@@ -41,36 +41,20 @@
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/139): Scrapper improvements.
     - Added FDS to scraper.
     - Added support to search for specific game id using id:###
-  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation134/pull/): Slide transition will slide vertically for vertical carousel.
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Additional sorting options - fixes #124
-    - Adding sorting options for the number of players, release date, genre, developer and publisher.
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #52 from HerbFargus/splash-updates
-    - add black splash
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #130 from jrassa/z-index
-    - implement z-index support for themeing system view and gamelist views
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #133 from pjft/RetroPie-master-filter-rebase
-    - ???
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #129 from pjft/ES-WhiteFlash
-    - Changes to mitigate white flashes in heavier themes
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #128 from ottopower/patch-2
-    - Update GamesDBScraper.cpp
-    - update default image scale value in documentation - #126
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/134): Slide transition will slide vertically for vertical carousel.
+  - [ENCHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/125): Added sorting options for the number of players, release date, genre, developer and publisher.
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/52): Switch to new splashscreen with black background
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/130): z-index support allow themes to specify drawing order ([docs](https://github.com/RetroPie/EmulationStation/blob/master/THEMES.md#element-rendering-order-with-z-index))
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/129): Changes to mitigate white flashes in heavier themes
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/128): Fixed Scrapping PSP games.
 - 2.1.8
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Fix issue #69
-    - Fixing user input from scraper. It now does an exact name search for the game. Anything not found by the normal game search can be found through this. It does not fail on special characters or when there are only three letter words.
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #108 from zigurana/SelectGamelistViewType
-    - Add Explicit Gamelist Type selection to GUI menu.
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #115 from pjft/RetroPie-master-filter-rebase
-    - Adding generic gamelist filter funcionality for ES, specifically genre, players, ratings and publisher/developer
+  - [ENCHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/108): Added menu option to explicitly choose the Gamelist type.
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/115): Added ability to filter gamelists by genre, players, ratings and publisher/developer.
 - 2.1.7
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #122 from jrassa/gamelist-scroll-bug
-    - fix black boxes appearing on gamelist after scrolling
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #118 from zigurana/RandomGame
-    - Go-to Random Game feature
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #109 from pjft/RetroPie-master-videofolders
-    - Adding metadata to folders
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #116 from jrassa/carousel-fix
-    - when loading carousel theme, keep checking system themes until one is found with a system view defined
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/122): Fix black boxes appearing on gamelist after scrolling
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/118): Added Go-to Random Game feature.
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/109): Added support for additional metadata fields on folders.
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/116): Fixed bug where carousel theme fails to load under certain conditions.
 - 2.1.6
   - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #112 from jrassa/video-view-image-fix
     - fix image ratio for first image in video game list view
