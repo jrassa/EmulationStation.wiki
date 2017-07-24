@@ -1,3 +1,5 @@
+- 2.4.1
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/180): Fixed bug with random game selection.
 - 2.4.0
   - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/168): Game Collections: Currently supports "All", "Favorites" and "Last Played" systems.
   - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/178): Moved slider menu items back to the top of menu to work around bug affecting some users.
