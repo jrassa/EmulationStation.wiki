@@ -56,38 +56,21 @@
   - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/109): Added support for additional metadata fields on folders.
   - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/116): Fixed bug where carousel theme fails to load under certain conditions.
 - 2.1.6
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #112 from jrassa/video-view-image-fix
-    - fix image ratio for first image in video game list view
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #111 from joolswills/pugixml_update
-    - update pugixml to v1.8.1 / convert to a submodule
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/112): Fix image ratio for first image in video game list view.
   - [](https://github.com/RetroPie/EmulationStation/pull/):we map to pageup/pagedown not leftbottom/rightbottom - fixes page up / down buttons in date input etc
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #101 from zigurana/SystemCaroussel
-    - System carousel theming
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/101): Added ability to theme the system carousel
 - 2.1.5
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #93 from dirk-de-bugger/TextEditComponent
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Improved TextEditComponent
-    - Fix initial text positioning and improve keyboard handling in TextEditComponent
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #102 from jrassa/videoMaxSize
-    - implement maxSize for videos
-    - (#96) implemented feature element to allow themes to support new features without breaking older versions of ES
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #94 from jrassa/gamelist-view-check
-    - don't enable video view if current theme doesn't support it
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #99 from FraserChapman/patch-1
-    - Fix for Neo Geo games not being scraped - Update GamesDBScraper.cpp
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/93): Fix initial text positioning and improve keyboard handling in TextEditComponent
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/102): Added maxSize support for videos.
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/94): Video view will no longer activate if the current theme does not support it.
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/99): Fix for Neo Geo games not being scraped.
 - 2.1.4
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #88 from fieldofcows/wsod_fix_pr
-    - Fix WSOD by loading textures on demand in a separate thread when a user configurable texture memory threshold is reached
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/88): Fix WSOD by loading textures on demand in a separate thread when a user configurable texture memory threshold is reached.
 - 2.1.3
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #84 from sselph/master
-    - Remove TheArchive scraper
-    - Merge pull request #83 from jrassa/no-splash
-    - Added a --no-splash option for disabling the ES logo
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/): Added ability to disable the splashscreen.
 - 2.1.2
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #78 from verybadsoldier/only_save_gamelist_diffs
-    - Instant Shutdown by only writing changes to gamelist.xml
+  - [ENHANCEMENT](https://github.com/RetroPie/EmulationStation/pull/78): Improve Shutdown time by only writing changes to gamelist.xml.
 - 2.1.1
-  - [](https://github.com/RetroPie/EmulationStation/pull/):fixes crash when saving meta data - #79
+  - [BUGFIX](https://github.com/RetroPie/EmulationStation/pull/79): Fix crash when saving metadata.
 - 2.1.0
-  - [](https://github.com/RetroPie/EmulationStation/pull/):Merge pull request #77 from fieldofcows/video_view
-    - Add video view to allow video preview of games in gamelist
-    - Add video view that is based on detail view but allows themes to include a video preview of the selected game along with a marquee image
+  - [NEW FEATURE](https://github.com/RetroPie/EmulationStation/pull/): Added video view to allow video preview of games in gamelist
