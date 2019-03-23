@@ -17,7 +17,7 @@ Inside the scripts folder, create a new directory for the kind of event you want
 | controls-changed | on change of the control settings (also calls config first) | |
 | settings-changed | on change of the regular (non-control) settings (also calls config first) | %new_theme% %old_theme% |
 | theme-changed | on change of theme (also calls settings-changed after) | |
-| game-start | before starting a game | |
+| game-start | before starting a game | %rom_path% %rom_name%|
 | game-end | after finishing a game | |
 | sleep | on screensaver activation| |
 | wake | on screensaver deactivation | |
