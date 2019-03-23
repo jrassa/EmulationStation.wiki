@@ -3,7 +3,7 @@ EmulationStation supports calling external scripts and executables on certain pr
 ### 1. The scripts directory
 First, create a new directory called scripts inside the config directory:
 
-Linux: ~/.emulationstation
+Linux: ~/.emulationstation/scripts
 
 ### 2. Event directories
 Inside the scripts folder, create a new directory for the kind of event you want to script:
