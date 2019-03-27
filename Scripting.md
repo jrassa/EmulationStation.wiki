@@ -10,7 +10,7 @@ Inside the scripts folder, create a new directory for the kind of event you want
 
 | Name | When | Arguments |
 | :---: | :---: |  :---: | 
-| quit	| on program quit | |
+| quit	| on program quit | %quit_mode% |
 | reboot | on system reboot (also calls quit first) | |
 | shutdown | on system shutdown (also calls quit first) | |
 | config-changed | on the change of any configuration option | |
